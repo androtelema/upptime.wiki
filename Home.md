@@ -20,5 +20,6 @@ Monitoring _other_ sites is possible but there should be only a few as (for exam
 * ...?
 
 
-You may request adding more by email to support(ät)informatik.uni-goettingen.de
+You may request adding more by email to support(ät)informatik.uni-goettingen.de or simply by creating an issue here in the project...
 
+Udo, 23.04.2021
